@@ -33,6 +33,8 @@ class Full_emp extends Employee {
         System.out.println("ID: " + getId());
         System.out.println("Name: " + getName());
         System.out.println("Monthly Salary: " + monthly_salary);
+        System.out.println("this is edited line");
+
     }
 }
 
